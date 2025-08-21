@@ -1,8 +1,14 @@
+import "./Home.css"
+import profilePic from "./assets/profile.png";
+
+
+
 function Home() {
   return (
-    <div className="card" style={{ width: "18rem", margin: "20px auto" }}>
+    <div className="container">
+    <div className="card" >
       <img
-        src="https://ibb.co/Txt1FBTR"
+        src={profilePic}
         className="card-img-top"
         alt="Profile"
       />
@@ -17,10 +23,8 @@ function Home() {
         </p>
       </div>
 
-      <ul className="list-group list-group-flush">
+      <ul className="card-text">
         <li className="list-group-item">B.Tech in Electronics & Communication</li>
-        
-        <li className="list-group-item">MERN Stack Developer</li>
       </ul>
 
       <div className="card-body">
@@ -49,6 +53,8 @@ function Home() {
           LinkedIn
         </a>
       </div>
+    </div>
+
     </div>
   );
 }

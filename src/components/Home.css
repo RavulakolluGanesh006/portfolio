@@ -1,0 +1,37 @@
+.card {
+  background: #0b1623;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  padding: 40px;
+  max-width: 900px;   /* wider card */
+  margin: 40px auto;  /* center it */
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0b1623;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 50px;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+.card-img-top {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 3px solid #1d9bf0;
+}
+.card-body {
+  flex: 1;
+  padding-left: 40px;
+  text-align: left;
+}

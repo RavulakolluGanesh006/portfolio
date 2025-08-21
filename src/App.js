@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import Navbar from "./components/Navbar";
-import About from "./components/About";
+
 import Education from "./components/Education";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
@@ -18,7 +18,6 @@ function App() {
       
       <main className="max-w-4xl mx-auto px-4 py-10">
         {activeSection === "home" && <Home />}
-        {activeSection === "about" && <About />}
         {activeSection === "education" && <Education />}
         {activeSection === "experience" && <Experience />}
         {activeSection === "projects" && <Projects />}
