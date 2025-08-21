@@ -1,0 +1,26 @@
+#skills{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    margin: 20px;
+    padding: 20px;
+    color: black;
+    gap: 25px;
+}
+
+span{
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+ h2{
+    margin-right:70px;
+    left: auto;
+    position: relative;
+    z-index: 1;
+    padding-right: 50px;
+
+ }

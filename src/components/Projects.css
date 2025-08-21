@@ -1,0 +1,9 @@
+#projects{
+    display: grid;
+    justify-content: center;
+    font-size: xx-large;
+    margin: 20px;
+    padding: 20px;
+    
+
+}

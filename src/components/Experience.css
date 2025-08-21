@@ -1,0 +1,13 @@
+#experience{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    margin: 20px;
+    padding: 20px;
+}
+.list-disc {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
